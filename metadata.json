@@ -1,0 +1,6 @@
+{
+  "name": "FoodBridge",
+  "description": "AI-powered food waste management and redistribution platform connecting surplus food donors with NGOs and volunteers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
